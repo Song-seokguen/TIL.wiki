@@ -38,5 +38,5 @@ Annotations : 워크플로 용이하게 관리 / 검사 전 상태로 쉽게 전
    하지만 쿠버네티스는 독립적인 구성들로 구성되며,
    각각의 구성들은 현재의 상태에서 원하는 상태로 계속적으로 이끌어줄 수 있는 상태를 가지며 이들이 모여 구성가능 할 수 있는 성격을 가진다.
  
-
-
+3-3. 컨테이너란?
+![](https://d33wubrfki0l68.cloudfront.net/e7b766e0175f30ae37f7e0e349b87cfe2034a1ae/3e391/images/docs/why_containers.svg)
