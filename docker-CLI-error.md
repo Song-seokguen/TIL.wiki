@@ -1,3 +1,4 @@
+- rhel은 docker-ce 지원안한다..
 -  exec: "docker-proxy": executable file not found in $PATH.
 - 도커 종류
  > CE(community edition) 개인용
