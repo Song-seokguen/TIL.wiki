@@ -15,3 +15,6 @@ let's talk about Docker!!
  - 도커 이미지 파일은 수백MB, 이를 매번 옮긴다 생각하면 비효율적 -> 수정되면 새로운 layer만들고 이미지를 동일 컨테이너에 옮기려면 바뀐 layer 층만 다운받아서 넘겨주면됨
 * 이미지 경로 ![](https://subicura.com/assets/article_images/2017-01-19-docker-guide-for-beginners-1/image-url.png)
 
+* 도커가 실행되는 방식
+![](https://subicura.com/assets/article_images/2017-01-19-docker-guide-for-beginners-2/docker-host.png)
+
