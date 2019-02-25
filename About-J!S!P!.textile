@@ -78,3 +78,29 @@
 
 
 출처: https://victorydntmd.tistory.com/155 [victolee]
+
+
+
+5) EL, JSTL
+EL (Expression Language)
+<%= %> , out.println()과 같은 자바코드를 
+더 이상 사용하지 않고 좀더 간편하게 출력을 지원하기 위한 도구.
+배열이나 컬렉션에서도 사용되고, JavaBean의 프로퍼티에서도 사용됩니다.
+
+
+
+▼ 문법
+
+Attribute형식에서는 <%= cnt + 1 %>를 쓰지 않고 ${cnt + 1}로 쓰고
+
+Parameter형식에서는 ${param.abc}으로 씁니다.
+
+
+
+
+여기서 cnt는 자바에서는 변수 이름이고, EL 식에서는 Attribute의 이름으로 해석되는데요. 
+
+값을 찾을때 Attribute는 작은 Scope에서 큰 Scope로 찾습니다.
+
+(page → request → session → application)
+
