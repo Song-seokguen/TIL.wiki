@@ -4,3 +4,6 @@ docker run \
   --name=grafana \
   -e "GF_INSTALL_PLUGINS=grafana-clock-panel,grafana-simple-json-datasource" \
   grafana/grafana
+
+
+docker exec -it grafana /bin/bash
