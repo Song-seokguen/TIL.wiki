@@ -25,12 +25,13 @@ https://kubernetes.io/ko/docs/setup/custom-cloud/kops/#%ED%81%B4%EB%9F%AC%EC%8A%
 Hosted Zones
 song.project1.com 으로 새로생성
 https://litiblue.github.io/dev/2018/03/14/KubernetesOnAWS.html
-
+--> aws 에서 kops 를 통한 kubectl 생성
 *
 sekgun16.com
 호스트 도메인 : dev.sekgun16.com
 clusters.dev.sekgun16.com
 KOPS가 바라보는 버킷 주소 : KOPS_STATE_STORE=s3://clusters.dev.sekgun16.com
+
 
 
 
