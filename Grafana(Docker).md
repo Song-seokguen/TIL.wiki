@@ -7,3 +7,5 @@ docker run \
 
 
 docker exec -it grafana /bin/bash
+
+- docker commit 3029a836e5d7 grafana/grafana:temp_3_31
