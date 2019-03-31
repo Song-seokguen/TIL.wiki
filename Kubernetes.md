@@ -54,6 +54,9 @@ kubectl expose
 kubectl create
 kubectl run
 kubectl describe
+- 삭제 : 
+   kubectl delete -n default deployment grafana      
+   kubectl delete -n NAMESPACE deployment DEPLOYMENT
 
 
 
