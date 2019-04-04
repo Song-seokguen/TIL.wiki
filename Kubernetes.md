@@ -62,3 +62,18 @@ kubectl describe
 
 ![](http://www.popit.kr/wp-content/uploads/2017/02/kube-600x434.png)
 
+
+권한관리
+---
+- kubectl exec -it <dashboard-pod> bash
+- ls -al /var/run/secrets/kubernetes.io/serviceaccount
+- kubectl create clusterrolebinding default-admin --clusterrole cluster-admin --serviceaccount=default:default
+- 참고 : https://stackoverflow.com/questions/52954810/kubespray-dashboard-warning-forbidden-popups
+
+prometheus-grafana monitoring
+---
+- kubectl create -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/master/deploy/monitoring/configuration.yaml
+
+
+
+
