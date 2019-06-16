@@ -54,6 +54,7 @@ kubectl expose
 kubectl create
 kubectl run
 kubectl describe
+kubectl apply -f *.yaml : 변경된 yaml파일을 참고해 pods에 적용
 - 삭제 : 
    kubectl get deployments --all-namespaces
    kubectl delete -n NAMESPACE deployment DEPLOYMENT
