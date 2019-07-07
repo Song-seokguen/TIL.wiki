@@ -19,5 +19,11 @@ docker cp sekgun16 tomcat_8:/usr/local/tomcat/webapps/
 docker commit -m "initial commit" -a "sekgun16" tomcat_8 tomcat8:0.1_song
 -> 반영된 컨테이너를 참조하여 새로운 이미지를 만든다.
 
+kubectl delete pod 
+
+
+push docker image to kubernetes registry
+
+kubectl apply -f basic-ingress.yaml
 
 
