@@ -1,0 +1,1 @@
+https://zzsza.github.io/development/2019/01/11/kubernetes-and-deployment/
