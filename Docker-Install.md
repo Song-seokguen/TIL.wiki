@@ -23,3 +23,5 @@ Docker install
 $ sudo service docker start
 - 부팅했을 때 자동으로 실행하기
 $ sudo chkconfig docker on
+
+--> 자동설치는 /usr/lib 경로 , 수동설치는 /var/lib 을 통해서
