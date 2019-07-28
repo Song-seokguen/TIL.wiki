@@ -26,3 +26,33 @@ docker volume create grafana-storage
 docker run  -d  -p 3000:3000 --name=grafana -v grafana-storage:/var/lib/grafana  -e "GF_INSTALL_PLUGINS=grafana-clock-panel,grafana-simple-json-datasource"  grafana/grafana
 
 ### prometheus(성능수집기), cadvisor(노드에서 사용되는 컨테이너의 상태,성능분석), NodeExporter(호스트 자체 성능 분석) 
+
+## node-exporter container 실행
+- docker run -d -p 9100:9100 --name node-exporter prom/node-exporter:v0.14.0
+
+## prometheus container 실행
+- prometheus.yml
+global:
+
+    scrape_interval: 5s
+
+    external_labels:
+
+        monitor: 'my-monitor'
+
+scrape_configs:
+
+    - job_name: 'node-exporter'
+
+      static_configs:
+
+          - targets: ['192.168.110.51:9100', '192.168.110.52:9100']
+### 
+
+docker run -d --name prometheus -h prometheus \
+ -v $(pwd)/prometheus.yml:/etc/prometheus/prometheus.yml \
+ prom/prometheus:v1.7.0 -config.file=/etc/prometheus/prometheus.yml
+
+###
+--> centos 에서 /etc/prometheus/prometheus.yml permission denied 에러나옴.. 구글에는 docker compose 3.2v 에러 및 prometheus v2.0.0 이상 권장
+--> 본인은 /etc/prometheus/prometheus.yml 경로가 아닌 local임의의 경로로 지정해서 해결.
