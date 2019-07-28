@@ -32,6 +32,7 @@ docker run  -d  -p 3000:3000 --name=grafana -v grafana-storage:/var/lib/grafana 
 
 ## prometheus container 실행
 - prometheus.yml
+
 global:
 
     scrape_interval: 5s
