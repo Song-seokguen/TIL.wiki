@@ -10,7 +10,7 @@ Docker install
  - libseccomp-2.3.1-3.el7.x86_64.rpm
 
  - libtool-ltdl-2.4.2-22.el7_3.x86_64.rpm
+ 
+ - (IF)selinux 가 걸려있으면 docker-engine-selinux 도 설치필요
 
-
-- Docker 
-https://yum.dockerproject.org/repo/main/
+### package download 주소 : https://yum.dockerproject.org/repo/main/
